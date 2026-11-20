@@ -1,263 +1,295 @@
-# Radar macro | Fronteira do conhecimento | atualizado em 2026-11-13
-Itens novos dos ultimos 7 dias: 43
+# Radar macro | Fronteira do conhecimento | atualizado em 2026-11-20
+Itens novos dos ultimos 7 dias: 50
 
-## NBER Working Papers (7)
+## NBER Working Papers (18)
 
-- Unconventional Monetary Policy and Deposit Retention
-  Autores: Philip Strahan, Tuo Yang
-  Link: https://www.nber.org/papers/w35985
-  Resumo: The two dimensions of unconventional monetary policy — holding the short rate at the zero-lower bound (ZLB) and quantitative easing (QE) — shifted deposit composition toward more interest-sensitive customers. The ZLB drew these customers by creating rate compression, which limited the benefit of searching for...
+- How Will the 340B Rebate Model Pilot Affect Covered Entity Finances?
+  Autores: Charles J. Courtemanche
+  Link: https://www.nber.org/papers/w36006
+  Resumo: The Health Resources and Services Administration (HRSA) plans to implement a pilot switching 340B from an upfront discount model to a rebate model for drugs in the Medicare Drug Price Negotiation Program (MDPNP). This study uses calibration methods to predict the impact of the rebate model pilot (RMP) on covered...
 
-- The Hidden Sharpe Ratio
-  Autores: Mikhail Chernov, Bryan T. Kelly, Semyon Malamud, Johannes Schwab
-  Link: https://www.nber.org/papers/w35988
-  Resumo: We estimate the maximal Sharpe ratio in large cross-sections of assets directly, without constructing the efficient portfolio. Covariance estimation in this setting requires regularization, which suppresses the contribution of small-eigenvalue directions. Our estimator progressively recovers this contribution,...
+- Horizontal Equity of Taxation: Citizen Beliefs and Policy Preferences
+  Autores: Pierre Bachas, Christopher A. Hoy, Anders Jensen, Mahvish Shaukat
+  Link: https://www.nber.org/papers/w36007
+  Resumo: Taxes are harder to enforce on the self-employed than on wage earners, creating horizontal inequities among taxpayers with similar incomes. Using tax microsimulation and household survey data from 29 developing countries, we show that horizontal inequities in actual tax systems are comparable in magnitude to vertical...
 
-- Clearing the Fog: Price Transparency, Market Churn, and Consumer Welfare in Short-Term Rentals
-  Autores: Ginger Zhe Jin, Liad Wagman, Jingyi Xing
-  Link: https://www.nber.org/papers/w35989
-  Resumo: We study California's short-term lodging price transparency law (AB 537), which from July 1, 2024 required Airbnb and other providers to advertise fee-inclusive prices. Using Coarsened Exact Matching to compare Airbnb listings in San Diego and San Francisco with those in Seattle and Chicago, we find that all-in...
+- Monetary policy in a Phelps–Winter Economy
+  Autores: Bruce C. Greenwald, Joseph E. Stiglitz
+  Link: https://www.nber.org/papers/w36008
+  Resumo: We use the Phelps-Winter customer market—providing a better theory of price determination for large parts of the economy than the standard model—to show that raising interest rates induces higher prices, as firms value current profits more, and are more willing to lose customers for short-term gains. These...
 
-- Peer Influence in College Applications
-  Autores: Ana M. Gazmuri, Elena Prager
-  Link: https://www.nber.org/papers/w35993
-  Resumo: This paper studies how exposure to peers affects college application behavior. We use neighbors who attend different high schools to mitigate concerns about common shocks. Using granular classroom-level data, we find that exposure to peers who have applied to a program increases application rates. Consistent with an...
+- Gambling for Goals
+  Autores: Costas Arkolakis, Spencer Y. Kwon, Dominic Russel, Claire Shi, Hyunjoo Yang
+  Link: https://www.nber.org/papers/w36010
+  Resumo: Young adults in advanced economies have grown more pessimistic about their economic prospects in recent years. At the same time, gambling-like financial activities have proliferated. We link these trends through a Friedman-Savage (1948) motive: when life goals such as homeownership or marriage seem out of reach,...
 
-- (In)Credible Development RCTs: False Discoveries, Low Power, and a Solution
-  Autores: Qingyuan Chai, Kevin Lang, Liang Zhong
-  Link: https://www.nber.org/papers/w35999
-  Resumo: We study the statistical credibility of randomized controlled trials (RCTs) in development economics and the optimal allocation of resources to replication. Using 745 principal-hypothesis tests from 190 articles in leading economics journals, we find that actual t-statistics peak well below the theoretical benchmark...
+- Investment and Governance: Through The Lens of Sustainability
+  Autores: Jitendra Aswani, Roberto Rigobon
+  Link: https://www.nber.org/papers/w36011
+  Resumo: Using 3,944 sustainable bond issuances by public firms from 2013 to 2022, we examine the causal effect of sustainable investment on governance adoption. A heteroskedasticity-based identification strategy reveals that a 1% increase in sustainable debt (by total debt) raises the likelihood of sustainable governance...
 
-- Vigilance, Risk Vulnerability, and the Precautionary Augment
-  Autores: Miles S. Kimball, Vincent A. Mastantuno
-  Link: https://www.nber.org/papers/w36001
-  Resumo: Risk raises the expected marginal utility of a prudent agent. We define this proportional change as the precautionary augment, which measures risk-induced changes in the marginal value of saving, the Lucas Tree risk-free rate, and asset prices in a derivative-saturated market where market-state securities provide...
+- Irregular Demand: The Anti-Compromise Effect in the Field
+  Autores: Nicola Gennaioli, John A. List, Matthias Rodemeier, Gregory K. Sun
+  Link: https://www.nber.org/papers/w36013
+  Resumo: Neoclassical demand obeys regularity: adding a good can only draw demand away from existing goods. In a natural field experiment with Lyft covering 7.2 million riders and 47 million choices, we randomize the presence and price of a premium ride. Contrary to regularity, the premium ride raises demand for the cheapest...
 
-- The Main Monetary Policy Shock
-  Autores: Christoph Boehm, Husang Kim, T. Niklas Kroner
-  Link: https://www.nber.org/papers/w36004
-  Resumo: We propose a novel procedure to identify a main monetary policy (MMP) shock as the linear combination of monetary policy surprises that best explains macroeconomic fluctuations. Implemented with two standard high-frequency yield-curve surprises and the Boehm and Kroner (2024) non-yield shock, the MMP shock explains...
+- The Labor Market Impact of Temporary High-Skill Immigration Programs
+  Autores: George J. Borjas
+  Link: https://www.nber.org/papers/w36014
+  Resumo: In 2019, about 1.2 million foreign workers were employed through temporary high-skill programs, including H-1B and OPT. This paper identifies likely temporary workers in the American Community Survey and measures their supply by education and field of degree. Natives in the most exposed skill groups experienced slower...
 
-## BIS Working Papers (4)
+- An Odd Approximation of Inflation for State Dependent Pricing Models
+  Autores: Luca Gagliardone, Mark Gertler, Simone Lenzu, Joris Tielens, Al-Mahdi Ebsim
+  Link: https://www.nber.org/papers/w36016
+  Resumo: We derive an aggregate state-space representation of state-dependent pricing models with random menu costs and strategic complementarities. The representation, derived from first principles, replaces the cross-sectional distribution of price gaps with a finite set of its moments (the first three), while preserving the...
 
-- "Eppur si muove": Convergence Within and Between Countries
-  Autores: Giovanni Lombardo
-  Link: https://www.bis.org/publications/working-paper-1396-eppur-si-muove-convergence-within-and-between-countries
+- The Last Arbitrage? Capital Flows, Development, and Infrastructure as an Asset Class
+  Autores: Anusha Chari, Monroe Gamble, Peter Blair Henry
+  Link: https://www.nber.org/papers/w36022
+  Resumo: Lucas (1990) asked why capital does not flow from rich to poor countries. When poor countries opened their stock markets to foreign investors in the late 1980s, it did: rich-country capital arbitraged away the excess return on emerging-market equity and created a new asset class. Infrastructure may offer the last such...
+
+- The Role of Parental Beliefs and Public Policies in Financing Higher Education: An Experimental Study
+  Autores: Francesco Agostinelli, Guglielmo Briscese, Giovanni M. Topa
+  Link: https://www.nber.org/papers/w36023
+  Resumo: Parents who want to financially support their child’s pursuit of higher education must save against assumptions about what college will cost and how it will be funded. This study examines how parental beliefs and future borrowing costs shape college saving decisions. Through a survey experiment with an embedded...
+
+- Aging and Structural Change: Cost Disease in the Care Sector
+  Autores: Nick Pretnar, Finn Kydland, Tonya Y. Kydland
+  Link: https://www.nber.org/papers/w36024
+  Resumo: For most of the service sector, market productivity growth has pulled production out of the home. We show that formal nursing care is an exception because its productivity growth has been negative. A two-sector general equilibrium overlapping generations model with informal care attributes the rise in formal care's...
+
+- The Health Effects of Eating Red Meat: A Natural Experiment in Alpha-Gal Syndrome
+  Autores: Vishal Patel, Christopher M. Worsham, Michael Liu-Hass, Anupam Jena
+  Link: https://www.nber.org/papers/w36025
+  Resumo: Observational associations between red meat consumption and cardiometabolic disease are confounded by diet and other health behaviors. Alpha-gal syndrome, a tick-borne allergy to mammalian meat, leads to an abrupt and involuntary cessation of red meat consumption. Using national electronic health records, we compared...
+
+- Federal Eminent Domain and Interstate Energy Infrastructure: Evidence from History
+  Autores: Zachary Liscow, Joseph S. Shapiro, Heidi L. Williams
+  Link: https://www.nber.org/papers/w36027
+  Resumo: We analyze a historical episode to generate evidence on how federal eminent domain authority affected construction of energy transportation infrastructure. The 1947 amendment to the Natural Gas Act gave federally approved interstate natural gas pipelines the power to acquire rights of way by eminent domain when...
+
+- Childhood Learning and Adult Earnings in Four LMIC Cohorts
+  Autores: Jishnu Das, Yash Dhuldhoya, Marta Favara, Amory Gethin, Alan Sánchez, Abhijeet Singh
+  Link: https://www.nber.org/papers/w36029
+  Resumo: Researchers and policymakers in low- and middle-income countries (LMICs) have customarily relied on indirect evidence to justify investments in learning, either by linking test scores to economic growth or by connecting adult cognitive assessments to earnings. This reliance on indirect evidence largely stems from the...
+
+- Clouds of Credit: Mapping the Financial Web Behind AI Compute
+  Autores: Stijn Van Nieuwerburgh, Zijin Su
+  Link: https://www.nber.org/papers/w36032
+  Resumo: We map the financial network supporting the AI buildout. Substantial equity cushions protect creditors against large obligations outstanding in mid-2026, but concentrated exposures and interconnected claims create weak links. Our calibrated model supports a large compute expansion in the coming years. The equilibrium...
+
+- The Recent and Impending Evolution of US Federal Support for State and Local Governments
+  Autores: Jeffrey Clemens, Anwita Mahajan
+  Link: https://www.nber.org/papers/w36034
+  Resumo: In the US federal system, the federal government provides substantial fiscal support to state and local governments. In this paper, we describe how the landscape of intergovernmental grants, which exceeded $1.2 trillion in 2025, evolved during and in the wake of the COVID-19 pandemic. We provide short-run evidence on...
+
+- Will AI Growth Reach the Developing World?
+  Autores: Daniel Björkegren, David Lagakos, Mitchell VanVuren
+  Link: https://www.nber.org/papers/w36035
+  Resumo: This paper explores how economic growth driven by AI will impact the developing world. Our analysis is based on a growth model of a developed and developing economy where AI services are traded on the world market, and may substitute for or complement different labor inputs in production. Preferences allow for the...
+
+- How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity
+  Autores: Emanuele Colonnelli, Marcio Cruz, Josh Lerner, Mariana Pereira-Lopez, Yuanchang Wei
+  Link: https://www.nber.org/papers/w36036
+  Resumo: Why does so little private capital flow to poor countries? We study how venture capital and private equity investors evaluate firms across countries, using an experimental survey of 1,485 investors in 108 countries who are incentivized to evaluate hypothetical investment opportunities with randomized firm...
+
+## BIS Working Papers (1)
+
+- Immigrants' skills and capital deepening: evidence from Chile
+  Autores: Alessandra Anna Palazzo, Carlos Madeira
+  Link: https://www.bis.org/publications/working-paper-1397-immigrants-skills-and-capital-deepening-evidence-chile
+  Data: 2026-11-17
+  Resumo: We study the effect of migration on firms’ capital deepening, leveraging a massive influx of immigrant workers with varying skill sets from Venezuela and Haiti in Chile between 2015 and 2019.
+
+## ECB Working Papers (1)
+
+- Monetary policy, segmented capital markets and innovation
+  Link: https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3311~66cc2a4d65.en.pdf
+  Data: 2026-11-17
+  Resumo: We identify a novel mechanism linking monetary policy, innovation, and capital-market segmentation. When capital markets are imperfectly integrated, contractionary monetary policy tightens the financing constraints of externally financed firms, amplifying the decline in innovation induced by tighter financial...
+
+## arXiv Econometria (econ.EM) (10)
+
+- The Statistical Cost of Second-Order Orthogonality
+  Autores: Juan Carlos Escanciano, Joël R. Terschuur
+  Link: https://arxiv.org/abs/2611.25702
+  Data: 2026-11-19
+  Resumo: Debiased machine learning removes the first-order effect of nuisance estimation, but the remaining quadratic bias can invalidate inference when nuisance functions are hard to learn. Second-order orthogonal moments remove this bias at the cost of additional variance. We characterize this cost as the minimum variance of...
+
+- Stability Bands for Feature Attribution: The Core, the Nucleolus and the Bargaining Set of Explained-Variance Games
+  Autores: Fernando Delbianco, Fernando Tohmé
+  Link: https://arxiv.org/abs/2611.25238
+  Data: 2026-11-18
+  Resumo: Shapley-value attributions are the default way of explaining machine-learning predictions in economics, but they report a single number per feature and say nothing about whether a coalition of features that jointly accounts for more than it receives could contest that allocation. We study feature attribution through...
+
+- Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection
+  Autores: Dominik Ammon, Julian Heinz
+  Link: https://arxiv.org/abs/2611.23952
+  Data: 2026-11-18
+  Resumo: We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic parameters within pre-specified groups of stocks. We show that pooled ARMA models admit an exact...
+
+- Developing a Subdistrict-Level Economic Progress Index Using Geospatial Data
+  Autores: Meenu Mohan, Siddhartha Chattopadhyay
+  Link: https://arxiv.org/abs/2611.23798
+  Data: 2026-11-18
+  Resumo: This paper develops an Economic Progress Index (EPI), a composite measure built from Earth Observation (EO) and open geospatial data with unsupervised Principal Component Analysis (PCA) weighting. The index captures the observable productive and enabling capacity of local economies and the intensity with which...
+
+- Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations
+  Autores: Tung Dang, The Hung Phung, Son Lam Nguyen, Tu Nguyen
+  Link: https://arxiv.org/abs/2611.22921
+  Data: 2026-11-17
+  Resumo: Prescriptive analytics initiatives in logistics, such as offline reinforcement learning and next-best-action systems, are often funded before anyone verifies that the available historical logs can support an improved decision policy. We formalise this pre-investment feasibility question via action-outcome coupling: a...
+
+- Exact and Approximate Maximum Likelihood Estimation for Multivariate Diffusions under High-Frequency Sampling
+  Autores: Duy Nguyen
+  Link: https://arxiv.org/abs/2611.22675
+  Data: 2026-11-17
+  Resumo: We establish the asymptotic theory of the exact maximum likelihood estimator (MLE) for discretely observed multivariate ergodic diffusions under high-frequency, long-span sampling, solving an open problem posed by \citet{YCW2019} and \citet{Li2013}. The drift may grow linearly, and the volatility is bounded away from...
+
+- Estimation and Model Selection in Factor Models with Long Memory
+  Autores: Dominik Ammon, Tobias Hartl, Rolf Tschernig
+  Link: https://arxiv.org/abs/2611.22289
+  Data: 2026-11-17
+  Resumo: Panels in economics, finance and climate science are often driven by common components that differ in memory, such as common trends, cycles, or joint shocks. We study approximate factor models whose common factors are fractionally integrated with heterogeneous and unknown memory and develop the asymptotic theory of...
+
+- The Online LSTM Prediction Models and The Term Structure of Predictions
+  Autores: Christian Gourieroux, Joann Jasiak, Cheng Zhong
+  Link: https://arxiv.org/abs/2611.22257
+  Data: 2026-11-17
+  Resumo: We examine and illustrate the properties of the Long Short Term Memory (LSTM) prediction models applied online to stationary inputs. We discuss the effects of: a) the network architecture that defines the admissible prediction functions, b) the objective function used to measure the prediction accuracy, and c) the...
+
+- High-Dimensional Approximate Factor Models with Score-Driven Dynamics: Estimation and Inference
+  Autores: Matteo Barigozzi, Enzo D'Innocenzo
+  Link: https://arxiv.org/abs/2611.20030
+  Data: 2026-11-15
+  Resumo: We propose a factor model for high-dimensional time series where the dynamics of the latent factors is generated by a multivariate score-driven model, thus allowing to model nonlinearities and heavy tails in both the conditional mean and the conditional variance. Estimation is in two steps: first the factors are...
+
+- Broken Adaptive Ridge in High-Dimensional Vector Autoregressions
+  Autores: Gianluca Cubadda, Luca Margaritella, Orest Prifti
+  Link: https://arxiv.org/abs/2611.18227
   Data: 2026-11-13
-  Resumo: Kremer, Willis, and You (2022) report that over six decades richer countries lost their growth advantage. Acemoglu and Molina (2022) and Pesaran and Smith (2026) reply that such regressions cannot measure catch-up when countries head toward different moving destinations.
+  Resumo: We study regularized estimation in high-dimensional vector autoregressions under physical dependence and row-wise approximate sparsity using the Broken Adaptive Ridge (BAR) estimator. BAR is an iteratively reweighted Ridge procedure whose fixed-point first-order conditions imply a coordinatewise thresholding rule that...
 
-- MaRCo@BIS: AI-agentic econometric analysis for central bankers
-  Autores: Marco Jacopo Lombardi, Taejin Park, Fernando Perez-Cruz
-  Link: https://www.bis.org/publications/working-paper-1395-marcobis-ai-agentic-econometric-analysis-central-bankers
-  Data: 2026-11-12
-  Resumo: This paper introduces MaRCo@BIS, the MAcroeconometric Research Companion: a framework of plain-text workflow files, a verified dictionary of canonical model specifications and a tested reference library, read by an off-the-shelf agentic coding environment.
+## IMF Working Papers (3)
 
-- Ready-to-run global liquidity stress tests for banks and banking systems
-  Autores: Christian Schmieder, Min Wei, Li Lian Ong
-  Link: https://www.bis.org/publications/working-paper-1394-ready-to-run-global-liquidity-stress-tests-banks-and-banking-systems
-  Data: 2026-11-11
-  Resumo: Liquidity risk remains a persistent threat to financial stability, as starkly demonstrated by the 2023 banking turmoil in the United States and Europe. Hence, the ability to quickly gauge banks’ liquidity risks could prove useful especially during periods of market stress, but also to assess differences in liquidity...
+- Cross-Border Banking Exposures and Macroeconomic Spillover Effects
+  Autores: Zhongxia Zhang, Francine Nyankiye
+  Link: https://doi.org/10.5089/9798229066655.001
+  Data: 2026-11-14
+  Resumo: Kenya is a regional financial center in Africa with sizeable banking activities. However, its cross-border banking linkages and the associated macroeconomic spillover effects have not been studied sufficiently. This paper presents facts about international banks' cross-border claims on Kenya, as well as Kenyan banks'...
 
-- US monetary policy, macroeconomic news and the global secular decline of interest rates
-  Autores: Boris Hofmann, Zehao Li, Steve Pak Yeung Wu
-  Link: https://www.bis.org/publications/working-paper-1393-us-monetary-policy-macroeconomic-news-and-global-secular-decline-interest-rates
+- Fast Payment Ecosystem Models and Performance in Brazil, the United States, and China
+  Autores: Yibin Mu
+  Link: https://doi.org/10.5089/9798229066709.001
+  Data: 2026-11-14
+  Resumo: This paper compares fast payment ecosystems in Brazil, the United States, and China, focusing on payment infrastructure, schemes, and applications. It examines how governance, interoperability, pricing, and access shape adoption, competition, trust, and resilience. The analysis finds that outcomes depend less on...
+
+- High-Frequency Evidence on Post-Covid Treasury Yields and Bond-Stock Comovement
+  Autores: Jing Zhou
+  Link: https://doi.org/10.5089/9798229066594.001
+  Data: 2026-11-14
+  Resumo: Since mid-2021, long-term Treasury yields have risen by more than 300 basis points, and Treasuries have provided less offset to stock market losses. We study both changes in a single high-frequency framework that uniformly measures yield moves in narrow windows around major macro data releases, Treasury debt issuance...
+
+## Journal of Monetary Economics (6)
+
+- Scaling up agricultural insurance
+  Autores: Jeremy Majerovitz, Heitor S. Pellegrina
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104019
+  Data: 2026-11-18
+
+- Comments on: “Unpacking non-tariff measures: Beyond the tip of the iceberg”
+  Autores: James R. Tybout
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104025
+  Data: 2026-11-17
+
+- Comment on “Slackness, openness, and the anatomy of cash transfer multipliers” by Minki Kim and Mitchell VanVuren
+  Autores: Dennis Egger
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104028
+  Data: 2026-11-16
+
+- Who pays for a ghost town? Local public finance and the geography of aging
+  Autores: Jingting Fan
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104024
+  Data: 2026-11-15
+
+- Uneven firm growth in a globalized world
+  Autores: Xiaomei Sui
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104020
+  Data: 2026-11-14
+
+- The mystery of land rights: Explorations on informal institutions in Ghana
+  Autores: Georgios Manalis, Karol Mazur
+  Link: https://doi.org/10.1016/j.jmoneco.2026.104021
+  Data: 2026-11-13
+
+## Quarterly Journal of Economics (1)
+
+- Earnings Instability
+  Autores: Peter Ganong, Pascal Noel, Christina Patterson, Joseph Vavra, Alexander Weinberg
+  Link: https://doi.org/10.1093/qje/qjag059
+  Data: 2026-11-17
+  Resumo: This paper uses high-frequency administrative data to show that most U.S. workers experience substantial month-to-month fluctuations in pay, even within ongoing employment relationships. Monthly earnings instability is pervasive but is masked in annual data. Moreover, this instability is unequally distributed:...
+
+## Review of Economic Studies (2)
+
+- From Design to Disclosure
+  Autores: S Nageeb Ali, Andreas Kleiner, Kun Zhang
+  Link: https://doi.org/10.1093/restud/rdag125
+  Data: 2026-11-17
+  Resumo: We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender's disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if...
+
+- Daddy’s Girl: Daughters, Managerial Decisions, and Gender Inequality
+  Autores: Maddalena Ronchi, Nina Smith
+  Link: https://doi.org/10.1093/restud/rdag096
   Data: 2026-11-10
-  Resumo: The global secular decline in long-term interest rates since the 1990s has been largely driven by cumulative yield changes during U.S. monetary policy announcement windows (FOMC windows).
+  Resumo: Using Danish registry data, we study how managers’ gender attitudes shape gender inequality in the workplace by exploiting the birth of a daughter—as opposed to a son—as a plausibly exogenous shock to male managers’ gender attitudes. Comparing within-firm changes in women’s labour outcomes depending on the gender of...
 
-## ECB Working Papers (3)
+## Econometrica (8)
 
-- The macroeconomic effects of defence spending: what impact beyond GDP?
-  Link: https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3310~6ef5699d9a.en.pdf
-  Data: 2026-11-12
-  Resumo: This paper estimates the macroeconomic effects of defence spending for a panel of up to 27 EU member states over 1999–2025 using Panel Local Projections. We look beyond the output multiplier that dominates the literature to trace the price implications of defence spending and the demand-side channels through which...
+- Optimal Formula Instruments
+  Autores: Kirill Borusyak, Peter Hull
+  Link: https://doi.org/10.3982/ecta24250
+  Data: 2026-11-19
+  Resumo: When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments...
 
-- The real and financial effects of local corporate tax increases: evidence from linked firm–bank data
-  Link: https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3309~4e8af93b3a.en.pdf
-  Data: 2026-11-11
-  Resumo: We study how local corporate tax increases affect firms’ financing and real activity. In Portugal, municipalities independently set a surtax on corporate income, generating plausibly exogenous variation across space and time. We link the universe of corporate balance sheets and profit-and-loss statements to loan-level...
+- Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups
+  Autores: Mert Demirer
+  Link: https://doi.org/10.3982/ecta19299
+  Data: 2026-11-19
+  Resumo: I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to...
 
-- Unlocking supervisory effectiveness in credit risk: insights from the ECB’s supervisory findings and measures
-  Link: https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3308~a6e82e37aa.en.pdf
-  Data: 2026-11-09
-  Resumo: This paper provides an assessment of supervisory effectiveness in credit risk using confidential data from ECB Banking Supervision. The analysis covers 8,106 supervisory measures issued and closed between 2016 and 2025. A central contribution is the construction of a measure level indicator of supervisory...
+- Comment on ‘Selection and Comparative Advantage in Technology Adoption’ by Tavneet Suri
+  Autores: Emilia Tjernström, Dalia Ghanem, Aleksandr Michuda, Oscar Barriga-Cabanillas, Travis J. Lybbert, Jeffrey D. Michler
+  Link: https://doi.org/10.3982/ecta21760
+  Data: 2026-11-19
+  Resumo: This paper illustrates and addresses weak identification in the correlated random coefficient (CRC) model that Suri (2011) uses to study agricultural technology adoption. Using the publicly available data set, which differs slightly from the version used in Suri (2011), we obtain different point estimates for the...
 
-## Fed FEDS Papers (2)
+- Intermediate Input Substitutability
+  Autores: Alessandra Peter, Cian Ruane
+  Link: https://doi.org/10.3982/ecta21141
+  Data: 2026-11-19
+  Resumo: We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for...
 
-- Artificial Intelligence and the U.S. Economy: Current Evidence
-  Link: https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm
-  Data: 2026-11-12
-  Resumo: Nick Carollo , Leland D. Crane , Daniel Garcia Molina , and Joseph Nichols We assess the current evidence on how AI-related investment and the use of AI are affecting the U.S. macroeconomy. Specifically, we document the boom in data center capital investment, the current rate of adoption of AI tools in the economy,...
+- Coalitions in Repeated Games
+  Autores: S. Nageeb Ali, Ce Liu
+  Link: https://doi.org/10.3982/ecta23921
+  Data: 2026-11-19
+  Resumo: This paper proposes a framework and solution concept for repeated coalitional behavior. We model history‐dependent schemes that use continuation promises and punishments to deter coalitions from blocking. We evaluate the effectiveness of these schemes with and without transferable utility, and apply the framework to...
 
-- Costly Misdemeanours: Labour Market Effects of Low-Level Drink-Driving Violations
-  Link: https://www.federalreserve.gov/econres/feds/costly-misdemeanours-labour-market-effects-of-low-level-drink-driving-violations.htm
-  Data: 2026-11-10
-  Resumo: Kabir Dasgupta , Marco Francesconi, Jonathan James Linda Kirkpatrick, and Alexander Plum This paper estimates the causal effect of a drink-driving conviction on labour market outcomes. Using linked administrative data and variation in the timing of first convictions in a staggered difference-in-differences design, we...
+- Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation
+  Autores: Mark Aguiar, Benjamin Moll, Florian Scheuer
+  Link: https://doi.org/10.3982/ecta24013
+  Data: 2026-11-19
+  Resumo: Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of...
 
-## arXiv Econometria (econ.EM) (12)
+- Two‐Sided Markets Shaped by Platform‐Guided Search
+  Autores: Kwok Hao Lee, Leon Musolff
+  Link: https://doi.org/10.3982/ecta22288
+  Data: 2026-11-19
+  Resumo: This paper investigates concerns that vertically integrated platforms like Amazon steer demand toward their own offers via algorithmic prominence, potentially harming consumers. On Amazon, for each product, the Buybox prominence algorithm selects one seller to feature, influencing which offers consumers consider....
 
-- Localizing Mean Shifts in High-Dimensional Vector Autoregressive Models
-  Autores: Hongqiang Sun, Sayar Karmakar, George Michailidis
-  Link: https://arxiv.org/abs/2611.16556
-  Data: 2026-11-12
-  Resumo: We study the localization of mean changes in high-dimensional vector autoregressions (VARs) when the autoregressive dynamics remain common across regimes. We develop a three-step procedure that first obtains preliminary change-point estimates from the raw series ignoring the dependence structure, then estimates a...
-
-- A Sensitivity Framework for Assessing External Validity
-  Autores: Ariel Boyarsky, Naoki Egami, Hongseok Namkoong
-  Link: https://arxiv.org/abs/2611.16242
-  Data: 2026-11-12
-  Resumo: Assessing the external validity of experimental results is a pervasive challenge in causal inference as internally valid findings need not generalize beyond sites in which the experiments were conducted. Since the number of sites is often smaller than the number of site-level variables that moderate causal effects, we...
-
-- Introducing and Repealing an EV Subsidy: Evidence from New Zealand's Clean Car Discount
-  Autores: Fabian Dunker, Jyotsna Garg
-  Link: https://arxiv.org/abs/2611.15947
-  Data: 2026-11-11
-  Resumo: New Zealand's Clean Car Discount (CCD) was a feebate scheme that offered rebates for low-emission vehicles from July 2021, added fees for high-emission vehicles from April 2022, and was abolished at the end of December 2023. Shortly afterwards, road user charges were introduced for electric vehicles (EVs). We study...
-
-- Hedging out the HEDGE Bias: Identifying Dynamic Partial-Equilibrium Effects with Panel LP-IV
-  Autores: Endong Wang, Ren Zhang
-  Link: https://arxiv.org/abs/2611.14434
-  Data: 2026-11-10
-  Resumo: Cross-sectional designs are widely used to estimate dynamic partial-equilibrium effects of an aggregate treatment. We show analytically that these estimates are biased when exposures to the treatment and to aggregate confounders are correlated or the confounders feed back into the treatment. This paper develops the...
-
-- Backtesting High-Dimensional Expected Shortfall
-  Autores: Zaichao Du, Juan Carlos Escanciano, Pei Pei
-  Link: https://arxiv.org/abs/2611.13882
-  Data: 2026-11-10
-  Resumo: Forecast evaluation increasingly uses high-dimensional predictors, but estimation and regularization of large predictive models can distort conventional backtests. This issue is particularly important for forecasting downside risk, where the signal-to-noise ratio is low. We develop out-of-sample Expected Shortfall...
-
-- Prediction Inference for Hybrid Models on Realized Volatility Forecasting
-  Autores: Kyle Parrella, Kejin Wu
-  Link: https://arxiv.org/abs/2611.13212
-  Data: 2026-11-09
-  Resumo: GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, while failing to assess the uncertainty of these point estimates. We approach this gap in two ways....
-
-- Identification, estimation, and robust inference of structural autoregressions for multidimensional data
-  Autores: Bernhard van der Sluis
-  Link: https://arxiv.org/abs/2611.13169
-  Data: 2026-11-09
-  Resumo: Many modern datasets such as cross-country panels have a multidimensional structure. Conventional approaches on structural vector autoregressions for identifying structural shocks are not directly suited to these settings where data are naturally organized as matrices or tensors, since the number of parameters grows...
-
-- Bayesian precision factor models for high-dimensional macroeconomic time series
-  Autores: Peter Dunson
-  Link: https://arxiv.org/abs/2611.12368
-  Data: 2026-11-09
-  Resumo: Series in a macroeconomic panel are almost all correlated with one another, which makes correlation a poor guide to which pairs are directly linked. For example, Treasury rates at different maturities are all highly correlated, yet a short and a long rate may be related only through the rates at maturities between...
-
-- Polynomial-Preserving Processes and Volatility Modelling in Discrete Time
-  Autores: Maciej Augustyniak, Alexandru Badescu, Zekun Zhang
-  Link: https://arxiv.org/abs/2611.10928
-  Data: 2026-11-07
-  Resumo: This paper develops a discrete-time framework for volatility modelling and derivative pricing based on polynomial preservation. The framework provides exact moments of arbitrary order and serial cross-moments of variance and return processes over any finite horizon through finite-dimensional matrix representations....
-
-- Panel Local Projections with Missing Data
-  Autores: Yubo Tao
-  Link: https://arxiv.org/abs/2611.10372
-  Data: 2026-11-07
-  Resumo: A panel local projection can remain identified even when missing data leave no complete regression case. We recover the projection over specified dates by combining factor-based conditional means with idiosyncratic covariances from observed pairs. Under strong factors in the auxiliary panel, sufficient factor...
-
-- Instant Payments After a Betting Ban: Evidence from Brazil
-  Autores: Rafael Voigtel, Guilherme Vianna
-  Link: https://arxiv.org/abs/2611.08859
-  Data: 2026-11-06
-  Resumo: Brazil has been facing major problems with delinquency, household debt, high interest rates, consumption, and access to credit. Betting has emerged in public debate as a possible contributing factor. On September 25, 2026, the federal government banned betting nationwide. We investigate how the ban affected instant...
-
-- Price-Volume Correlations Are Always Zero
-  Autores: Victor Olkhov
-  Link: https://arxiv.org/abs/2611.08528
-  Data: 2026-11-04
-  Resumo: We argue that the use of the empirical time series of values, volumes, and prices of consecutive trades made during the averaging interval to calculate the price-volume correlation in a way that follows the definition of correlation always gives zero correlation. We show that the usual expression for the empirical...
-
-## IMF Working Papers (6)
-
-- Monetary Policy Under Network-Level Bottlenecks
-  Autores: Galip Kemal Ozhan, Nick Sander, Sebastian Wende, Sihwan Yang
-  Link: https://doi.org/10.5089/9798229065931.001
-  Data: 2026-11-06
-  Resumo: This paper studies monetary policy in the presence of temporary, sector-level supply bottlenecks within a rich production-network framework. We first show that binding sectoral constraints steepen the aggregate supply curve and alter the inflation-output trade-off when they interact with shifts in demand. Our main...
-
-- Household Vulnerability, Bank Solvency, and Policy Design in the Middle East War
-  Autores: Claudio Barbieri, Rafel Moyà Porcel, Laura Valderrama
-  Link: https://doi.org/10.5089/9798229064088.001
-  Data: 2026-11-06
-  Resumo: We develop a framework that links household balance sheets, bank solvency, and consumption to quantify the transmission of macroeconomic shocks and the effects of policy interventions. Using the 2023 Household Finance and Consumption Survey and supervisory bank-level data for 20 euro area countries, we project...
-
-- A Flexible Composite Term Structure of Inflation Expectations
-  Autores: Yan Carriere-Swallow, Jason Lu, Ken Teoh
-  Link: https://doi.org/10.5089/9798229064262.001
-  Data: 2026-11-06
-  Resumo: We develop a flexible methodology for estimating a real-time term structure of inflation expectations from heterogeneous survey- and market-based sources. Our Nelson-Siegel Internally Consistent Expectations model extends the standard dynamic Nelson-Siegel state-space model by imposing a restriction that forecasts of...
-
-- From Calibration to Estimation
-  Autores: Andrés González Gómez, Juan David Prada Sarmiento
-  Link: https://doi.org/10.5089/9798229065016.001
-  Data: 2026-11-06
-  Resumo: Quarterly Projection Models (QPMs) are widely used at central banks but rarely estimated by full Bayesian methods, because rational-expectations solvers and shock-variance priors resist gradient-based inference. We develop a workf low pairing the structure-preserving doubling algorithm, automatic dif ferentiation and...
-
-- IMFNow
-  Autores: Hany Abdel-Latif, Samuele Centorrino, Max-Sebastian Dovi
-  Link: https://doi.org/10.5089/9798229065092.001
-  Data: 2026-11-06
-  Resumo: Nowcasting GDP in low-income and fragile economies poses a set of problems that bind at once: short and noisy samples, ragged-edge releases, non-stationary regressors, model-selection uncertainty, the need to communicate uncertainty and attribution to non-technical audiences, and frequent within-quarter updates....
-
-- Divide and Indebt
-  Autores: Davide Furceri, Marcos Poplawski Ribeiro, Ervin Prifti
-  Link: https://doi.org/10.5089/9798229063265.001
-  Data: 2026-11-06
-  Resumo: This paper quantifies the macro-fiscal consequences of geoeconomic fragmentation using the Geopolitical Fragmentation Index of Fernández Villaverde, Mineyama, and Song (2024). Using a panel of 90 economies over 1990−2022, we identify structural fragmentation shocks in a panel SVAR and trace their dynamic effects...
-
-## Journal of Monetary Economics (3)
-
-- Cash transfers in developing countries: Local multipliers, aggregate effects, and external adjustment
-  Autores: Arthur Mendes, Wataru Miyamoto, Thuy Lan Nguyen, Steven Pennings
-  Link: https://doi.org/10.1016/j.jmoneco.2026.104022
-  Data: 2026-11-10
-
-- Dollar pricing, inflation, and search frictions
-  Autores: Andres Drenik, Diego J. Perez
-  Link: https://doi.org/10.1016/j.jmoneco.2026.104023
-  Data: 2026-11-07
-
-- The inflationary effects of fiscal stimulus
-  Autores: Shlok Goyal, Avi Lipton, Borui N. Zhu
-  Link: https://doi.org/10.1016/j.jmoneco.2026.104007
-  Data: 2026-11-06
-
-## Quarterly Journal of Economics (3)
-
-- Labor Market Tightness and the Reversal of Inequality Trends in Germany
-  Autores: Christian Dustmann, Martin Friedrich, Carl Gergs, Uta Schönberg
-  Link: https://doi.org/10.1093/qje/qjag057
-  Data: 2026-11-10
-  Resumo: Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This...
-
-- Channeled Attention and Stable Errors
-  Autores: Tristan Gagnon-Bartsch, Matthew Rabin, Joshua Schwartzstein
-  Link: https://doi.org/10.1093/qje/qjag055
-  Data: 2026-11-09
-  Resumo: People persist in mistaken beliefs even in settings with high stakes, abundant data, and repeated opportunities to learn—settings where standard arguments imply they should correct their errors. We develop an attention-based framework for understanding why errors persist. When a person channels his attention through...
-
-- When Insurers Exit: Climate Losses, Fragile Insurers, and Mortgage Markets
-  Autores: Parinitha Sastry, Ishita Sen, Ana-Maria Tenekedjieva
-  Link: https://doi.org/10.1093/qje/qjag053
-  Data: 2026-11-07
-  Resumo: This paper uses a range of natural experiments to show how mispricing of climate risk in mortgages and property insurance creates large taxpayer exposures and leads to excess credit flows to risky areas. Our central finding is that the government-sponsored enterprises’ (GSEs) policies for evaluating property insurers...
-
-## Review of Economic Studies (3)
-
-- Fertility and Family Leave Policies in Germany: Optimal Policy Design in a Dynamic Framework
-  Autores: Hanna Wang
-  Link: https://doi.org/10.1093/restud/rdag124
-  Data: 2026-11-06
-  Resumo: I develop and estimate a life-cycle discrete-choice model of fertility and female labour supply to study the optimal design of a range of child-related policies. First, I examine two German reforms that introduced wage-contingent parental leave payments and expanded access to low-cost public childcare. I find that...
-
-- Optimal Policy Rules in HANK
-  Autores: Alisdair McKay, Christian K Wolf
-  Link: https://doi.org/10.1093/restud/rdag069
-  Data: 2026-11-05
-  Resumo: We characterize optimal policy rules in a business-cycle model with nominal rigidities and heterogeneous households. The policymaker has access to two instruments: the short-term nominal rate, and lump-sum transfer payments. A policymaker with a traditional dual mandate that targets aggregates uses the same policy...
-
-- Competition in Markups: A Theory of the Lerner Index in Networks and General Equilibrium
-  Autores: Lingxuan Wu
-  Link: https://doi.org/10.1093/restud/rdag123
-  Data: 2026-11-05
-  Resumo: What determines demand elasticities and markups in production networks, where firms' demand and pricing are interdependent? I propose competition in markups, an equilibrium concept in which firms choose markups, taking other firms' markups as given. In partial equilibrium with vertical structures, it links upstream...
+- Extreme Value Theory With Heterogeneous Agents
+  Autores: Sephorah Mangin
+  Link: https://doi.org/10.3982/ecta22276
+  Data: 2026-11-19
+  Resumo: Extreme value processes feature in any economic model in which agents receive a number of draws from some distribution of values and we examine the behavior of the maximum value in the limit as the number of draws becomes large. This paper asks: Do the average outcomes of such processes change when different agents...
