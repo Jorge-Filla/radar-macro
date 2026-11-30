@@ -5,7 +5,7 @@ name: Fronteira do conhecimento
 on:
   schedule:
     # Sexta 07:00 UTC = 04:00 em Brasilia
-    - cron: "0 7 * * 5"
+    - cron: "12 1 * * 5"
   workflow_dispatch:
 
 permissions:
