@@ -1,143 +1,112 @@
-# Radar macro | Analises de ponta | atualizado em 2026-11-27
-Itens novos dos ultimos 7 dias: 24
+# Radar macro | Analises de ponta | atualizado em 2026-12-04
+Itens novos dos ultimos 7 dias: 18
 
-## Fed FEDS Notes (5)
+## BIS Bulletin (2)
 
-- The Surprising Stability of Hedge Fund Repo Haircuts
-  Link: https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html
-  Data: 2026-11-25
-  Resumo: Samuel J. Hempel , R. Jay Kahn , Mia R. Kurta, and Ioana Neamtu Haircuts are a primary way cash lenders in the $12 trillion U.S. repo market protect themselves against losses if a borrower defaults. Haircuts in the Treasury repo market have drawn growing attention from policymakers and researchers since March 2020,...
+- AI firms’ FX borrowing
+  Autores: Adam Cap, Sebastian Doerr, Kumar Rishabh
+  Link: https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing
+  Data: 2026-12-04
+  Resumo: Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; smaller firms borrow mainly through US dollar loans.
 
-- Why Has Global Trade Remained Resilient Despite High Trade Policy Uncertainty?
-  Link: https://www.federalreserve.gov/econres/notes/feds-notes/why-has-global-trade-remained-resilient-despite-high-trade-policy-uncertainty-20261124.html
-  Data: 2026-11-24
-  Resumo: Juan M. Londono , Sai Ma , and Sophia Qin Trade policy uncertainty reached historic highs in 2025 and remained elevated through the first half of 2026, with media coverage increasingly focused on tariffs, shipping disruptions, and changing trade rules. Yet global trade continued to expand during this period, with...
+- Foreign demand for stablecoins and the US dollar
+  Autores: Rashad Ahmed, Iñaki Aldasoro
+  Link: https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar
+  Data: 2026-12-03
+  Resumo: Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emerging market and developing economies.
 
-- Increasing International Interdependence: Global Supply Chains and Cross-Border Macroeconomic Spillovers
-  Link: https://www.federalreserve.gov/econres/notes/feds-notes/increasing-international-interdependence-global-supply-chains-and-cross-border-macroeconomic-spillovers-20261120.html
-  Data: 2026-11-20
-  Resumo: Francois de Soyres International production is increasingly organized through networks of firms that source inputs, assemble products, and supply customers across borders. As these networks deepen, conditions in one country matter more for output and prices in another, so domestic outcomes depend less on domestic...
+## VoxEU (CEPR) (14)
 
-- Europe’s Natural Gas Outlook for the Upcoming Winter 2026/2027
-  Link: https://www.federalreserve.gov/econres/notes/feds-notes/europes-natural-gas-outlook-for-the-upcoming-winter-2026-2027-20261120.html
-  Data: 2026-11-20
-  Resumo: Johannes Fleck Europe is entering the 2026–27 winter with unusually low natural gas inventories. At the end of September 2026, gas storage in the EU was about 72 percent full, the lowest fill rate for that month since EU-wide data are available (from 2011) and about 11 percentage points below last September.
+- Undiversified entrepreneurs and the hidden cost of playing it safe
+  Autores: Steffen Andersen, Damiano Argan, Luigi Guiso, Fabiano Schivardi
+  Link: https://cepr.org/voxeu/columns/undiversified-entrepreneurs-and-hidden-cost-playing-it-safe
+  Data: 2026-12-04
+  Resumo: Owners of private firms typically keep a large share of their overall wealth in their own business. This column uses Danish registry data and an unusual source of variation in owners' wealth concentration – the divorce of a minority shareholder – to show that when owners become more exposed to their firm's risk, they...
 
-- When productivity booms, do interest rates rise?
-  Link: https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html
-  Data: 2026-11-20
-  Resumo: Antoine Lepetit , and David Miller Long-term interest rates have risen sharply since the COVID period. Concurrently, advances in artificial intelligence (AI) have raised the prospect of a sustained increase in productivity growth. As many observers have noted, standard macroeconomic theory predicts that expectations...
+- Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets
+  Autores: Andrea Poinelli, Loriana Pelizzon, Davide Tomio, Benoit Nguyen, Tobias Linzert
+  Link: https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets
+  Data: 2026-12-04
+  Resumo: Hedge funds are dominant in Europe’s government bond and repo markets. Using new regulatory data, this column argues that their arbitrage strategies are a key driver of repo rates. Hedge funds are elastic in the cash bond market but inelastic in repo, pushing repo rates on German government bonds away from the ECB’s...
 
-## NY Fed Liberty Street Economics (2)
+- Emerging markets in the AI economy: The gains lie downstream
+  Autores: Cevat Giray Aksoy, Aleks Bendaj, Tim Deisemann, Pablo García Guzmán, Helena Schweiger
+  Link: https://cepr.org/voxeu/columns/emerging-markets-ai-economy-gains-lie-downstream
+  Data: 2026-12-03
+  Resumo: Advanced AI relies on a capital-intensive supply chain of chips, data centres, electricity and specialised research, all concentrated in a handful of economies. Drawing on new analysis in the EBRD Transition Report 2026–27, this column shows that economies in the EBRD regions play almost no role in these upstream...
 
-- As Corporate Bond Markets Grow, Is Bank Lending Shrinking?
-  Link: https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/
-  Data: 2026-11-24
-  Resumo: The size of global corporate bond markets has increased dramatically over the past three decades. As of the end of 2024, nonfinancial corporate bonds issued by U.S. firms accounted for 29 percent of U.S. GDP. In other advanced economies, though bond markets remain smaller than in the U.S., corporate bonds were on...
+- Microeconomic foundations of macroeconomic stabilisation: Robert Hall, Nobel laureate
+  Autores: Valerie Ramey
+  Link: https://cepr.org/voxeu/columns/microeconomic-foundations-macroeconomic-stabilisation-robert-hall-nobel-laureate
+  Data: 2026-12-03
+  Resumo: When the predictions of the traditional Keynesian models broke down during the 1960s and 1970s, macroeconomists realised that their assumptions that households and firms followed simple, myopic decision rules were leading to faulty policy recommendations. This column reviews the contributions of Robert Hall, the...
 
-- What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics?
-  Link: https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/
-  Data: 2026-11-23
-  Resumo: Growth in the U.S. working-age population has fallen to near zero with the recent sharp drop in net immigration. Given the ongoing decline in the native-born working-age population, the available labor supply could soon begin to shrink. The demographic path the U.S. may soon navigate has already been trod by several...
+- Updating our picture of work in the age of AI
+  Autores: Jennifer Wang, Andreas Haupt, Isaac Robinson, Phil Lewis, Erik Brynjolfsson, Diyi Yang
+  Link: https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai
+  Data: 2026-12-02
+  Resumo: Understanding how AI is changing jobs requires an up-to-date account of what people do at work. This column introduces a way to build occupational task lists through AI-conducted interviews with workers. In a pilot study of six US occupations, the interviews reveal responsibilities missing from existing lists and...
 
-## VoxEU (CEPR) (15)
+- National and local wage setting in monopsonistic labour markets
+  Autores: Emanuele Ciani, Alberto Dalmazzo, Guido de Blasio
+  Link: https://cepr.org/voxeu/columns/national-and-local-wage-setting-monopsonistic-labour-markets
+  Data: 2026-12-02
+  Resumo: National wage contracts are often criticised for worsening unemployment in low-productivity regions. Drawing on evidence from Italy, this column shows that employer monopsony power is stronger precisely where productivity is lower. A spatial equilibrium model with labour mobility frictions and local monopsony,...
 
-- The chokepoints Europe cannot see
-  Autores: Marco Perugini
-  Link: https://cepr.org/voxeu/columns/chokepoints-europe-cannot-see
-  Data: 2026-11-27
-  Resumo: European users account for roughly 38% of global stablecoin transaction volume – almost entirely in dollar-denominated tokens with shutdown mechanisms written into their software. This column argues that while Europe's regulatory response has been substantial, it is calibrated to a different threat. Europe should...
+- The persistent financial development bridge between advanced and developing economies
+  Autores: Erik Feyen, Davide S. Mare, Ata Bertay, Jose Marzluf
+  Link: https://cepr.org/voxeu/columns/persistent-financial-development-bridge-between-advanced-and-developing-economies
+  Data: 2026-12-01
+  Resumo: How has financial development evolved in developing economies over the past two decades? Are developing countries converging toward advanced economies? This column argues that a financial divide persists between advanced and developing economies, especially in financial markets. Drawing on new data and indices from...
 
-- Michael Woodford, 2026 Nobel laureate in Economic Sciences
-  Autores: Stephanie Schmitt-Grohe
-  Link: https://cepr.org/voxeu/columns/michael-woodford-2026-nobel-laureate-economic-sciences
-  Data: 2026-11-27
-  Resumo: The 2026 Nobel prize in economics was awarded to Robert Hall and Michael Woodford for providing microeconomic foundations of macroeconomic stabilisation policy. This column outlines the contributions of Michael Woodford, particularly to the development of the new Keynesian model. This model introduces nominal...
+- Scientific evidence can inform policy debate across political divides
+  Autores: Marco Bertoni, Paolo Falco, Luigi Guiso, Tullio Jappelli, Roberto Nisticò
+  Link: https://cepr.org/voxeu/columns/scientific-evidence-can-inform-policy-debate-across-political-divides
+  Data: 2026-12-01
+  Resumo: Debates over immigration, welfare, and pension reform face a shared challenge: citizens often disagree about what policies actually achieve. This column examines whether people in Italy learn from scientific evidence when the media reporting it have an identifiable political orientation. Research-based information...
 
-- Explaining the stock market: Why is it still so hard?
-  Autores: Bryan Kelly, Yinan Su, Chao Zhang
-  Link: https://cepr.org/voxeu/columns/explaining-stock-market-why-it-still-so-hard
-  Data: 2026-11-26
-  Resumo: Physicists could already explain the motion of planets with extraordinary precision centuries ago. Finance still struggles to explain yesterday’s stock market movement. This column identifies a foundational failure of empirical asset pricing and makes significant progress towards explaining market movements using AI....
+- Obsolete: The IMF and World Bank’s 2026 Low-Income Country Debt Sustainability Framework
+  Autores: Indermit Gill, Brian Pinto
+  Link: https://cepr.org/voxeu/columns/obsolete-imf-and-world-banks-2026-low-income-country-debt-sustainability-framework
+  Data: 2026-11-30
+  Resumo: The World Bank and IMF recently concluded the 2026 review of the Low-Income Country Debt Sustainability Framework, used to assess debt sustainability in low- and middle-income developing countries. This column argues that the framework should have been overhauled during the previous review in 2017 to recognise that...
 
-- The demographics of technology adoption and productivity growth
-  Autores: Nils H. Lehr
-  Link: https://cepr.org/voxeu/columns/demographics-technology-adoption-and-productivity-growth
-  Data: 2026-11-26
-  Resumo: Advanced economies are counting on artificial intelligence to revive productivity growth just as their workforces age. This column argues that the two trends are closely connected, because young workers adopt new technologies at far higher rates than old workers. Evidence from US local labour markets shows that...
+- The birth and death of currencies since 1850
+  Autores: Inaki Aldasoro, Jon Frost, Rudraksh Kansal, Catherine Schenk
+  Link: https://cepr.org/voxeu/columns/birth-and-death-currencies-1850
+  Data: 2026-11-30
+  Resumo: Decisions to join a currency union, launch a new national currency, and adopt or reject a foreign currency are commonplace around the world. This column introduces a new database of state-issued currencies over 1850–2026. Of the 568 recorded currencies, 163 are still in circulation; the median lifespan of a currency...
 
-- Rent sharing under innovation tax breaks
-  Autores: Sabien Dobbelaere, Ana Popovici
-  Link: https://cepr.org/voxeu/columns/rent-sharing-under-innovation-tax-breaks
-  Data: 2026-11-26
-  Resumo: Governments use tax incentives to encourage innovation, but their benefits may extend beyond the firms claiming them. Using the Dutch innovation box and linked employer-employee data, this column shows that firms share part of their additional after-tax profits with incumbent workers, including those not directly...
+- Not just another supply shock: Monetary policy trade-offs from climate mitigation policies
+  Autores: Benjamin Carton, Lukasz Krebel, Danae Kyriakopoulou, Edwin Millar, Lukas Stiefel, Nicolas Stoffels, James Talbot, Simon Voigts, Sebastian Wende
+  Link: https://cepr.org/voxeu/columns/not-just-another-supply-shock-monetary-policy-trade-offs-climate-mitigation-policies
+  Data: 2026-11-29
+  Resumo: Climate mitigation policies introduced by governments reduce the long-term physical impacts of climate change, but they can also generate short- and medium-term economic effects that imply trade-offs for central banks. This column examines these trade-offs. It outlines the channels through which climate mitigation...
 
-- EU economic outlook: Weathering the shock but eroding fiscal buffers
-  Autores: Maarten Verwey, Laura Bardone, Kristian Orsini
-  Link: https://cepr.org/voxeu/columns/eu-economic-outlook-weathering-shock-eroding-fiscal-buffers
-  Data: 2026-11-25
-  Resumo: Supported by the trade spillovers from the strong AI investment cycle, the European economy has weathered the prolonged energy shock better than feared. Yet, as this column describes, energy pressures and tighter financial conditions weigh on the outlook: growth should remain steady, while elevated inflationary...
+- How labour demand is changing as AI improves
+  Autores: Sakai Ando, Divya Kirti, Willa Lin, Assyifa Szami Ilman
+  Link: https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves
+  Data: 2026-11-29
+  Resumo: The rapid advances in AI have raised concerns about labour market disruption. Drawing on over 700 million online job postings across 110 economies, this column finds that labour demand has declined by nearly 10% in more AI-exposed occupations, but this impact has stabilised even as AI has become more capable....
 
-- Immigration and native welfare: The effect through wages and taxes
-  Autores: Michele Battisti, Giovanni Peri, Eleonora Romano
-  Link: https://cepr.org/voxeu/columns/immigration-and-native-welfare-effect-through-wages-and-taxes
-  Data: 2026-11-25
-  Resumo: Debates on immigration usually treat its labour market and fiscal effects separately. This column discusses the consequences of bringing them together in a model calibrated to 17 high-income countries. An inflow equal to 1% of the labour force, with the education mix of recent arrivals, raises native welfare in 14 of...
+- Helping European firms achieve continental scale: Quantifying the economic gains from a 28th regime
+  Autores: Allan Gloe Dizioli, Alexandra Fotiou, Jose M. Garrido
+  Link: https://cepr.org/voxeu/columns/helping-european-firms-achieve-continental-scale-quantifying-economic-gains-28th
+  Data: 2026-11-28
+  Resumo: Europe’s fragmented business landscape can make it difficult for firms to expand across borders and reach scale. This column examines the economic case for a 28th European enterprise regime: an optional EU-wide legal framework covering firm formation, financing, and insolvency. Model-based simulations suggest that a...
 
-- Central bank retail deposits in the past: Lessons for the central bank digital currency debate
-  Autores: Pamfili Antipa, Anna Grodecka-Messi, Marius Hafke, Clemens Jobst, Enrique Jorge-Sotelo, Daniel Kaufmann, Eva Mulder, Kilian Rieder, Stefano Ugolini
-  Link: https://cepr.org/voxeu/columns/central-bank-retail-deposits-past-lessons-central-bank-digital-currency-debate
-  Data: 2026-11-25
-  Resumo: A retail central bank digital currency would give households direct access to central bank money. This would not be a first: until the mid-20th century, many European central banks offered deposit accounts to the non-bank public. Drawing on new archival evidence for nine central banks, this column shows that access to...
-
-- Emerging Europe’s defence industrial base: Between legacy firms and new entrants
-  Autores: Federica Coelli, Catalina Cozariuc, Anton Grahed
-  Link: https://cepr.org/voxeu/columns/emerging-europes-defence-industrial-base-between-legacy-firms-and-new-entrants
-  Data: 2026-11-24
-  Resumo: Defence budgets are rising across Europe, and several EBRD economies are leading the shift. Whether higher spending supports domestic industry depends on who can supply it. Drawing on the EBRD Transition Report 2026-27, this column shows that emerging Europe’s defence industry combines large, unproductive state-owned...
-
-- When transparency raises prices: Lessons from California’s all-in pricing law for short-term rentals
-  Autores: Ginger Jin, Liad Wagman, Jingyi Xing
-  Link: https://cepr.org/voxeu/columns/when-transparency-raises-prices-lessons-californias-all-pricing-law-short-term
-  Data: 2026-11-24
-  Resumo: Governments are cracking down on hidden fees, expecting all-in prices to sharpen competition and lower what consumers pay. This column studies California’s 2024 requirement that short-term rentals advertise fee-inclusive prices. Guests became more price-sensitive, yet prices rose by about 5%. Consumers still gained on...
-
-- Shorter workweeks do not share work: Evidence from France's 35-hour reform
-  Autores: Pauline Carry, Claire Montialoux, Elio Nimier-David, Alexandra Roulet, Nina Roussille
-  Link: https://cepr.org/voxeu/columns/shorter-workweeks-do-not-share-work-evidence-frances-35-hour-reform
-  Data: 2026-11-23
-  Resumo: Proposals to shorten the workweek are back on the policy agenda in Europe and the US. This column draws on France’s 35-hour reform to assess two central promises: work-sharing and productivity gains. In 2000, France cut the standard workweek from 39 to 35 hours at unchanged monthly pay and paired it with payroll tax...
-
-- Inside fiscal policy: A new dataset on government actions
-  Autores: Hites Ahir, Miyoko Asai, Matthieu Bellon, Maria Chiara Cavalleri, Shuvam Das, Davide Furceri, Faizaan Kisat, Aiko Mineshima, Irene Rausell Moreno, Vishal...
-  Link: https://cepr.org/voxeu/columns/inside-fiscal-policy-new-dataset-government-actions
-  Data: 2026-11-23
-  Resumo: Cross-country data on what governments do are scarce. This column introduces the Global Fiscal Actions dataset, a new quarterly database of tax and spending measures in 142 countries since 1990, constructed using large language models to classify fiscal actions by their direction, instrument, motivation,...
-
-- Researcher choices matter: Synthetic controls and California’s $20 fast-food minimum wage
-  Autores: Jeffrey Clemens, Olivia Edwards, Jonathan Meer, Joshua Nguyen
-  Link: https://cepr.org/voxeu/columns/researcher-choices-matter-synthetic-controls-and-californias-20-fast-food-minimum
-  Data: 2026-11-22
-  Resumo: Studies of California's $20 fast-food minimum wage disagree about whether it reduced employment. Much of the disagreement arises from a substantial number of seemingly innocuous researcher decisions on comparison group construction. This column reports the results of 1,440 plausible synthetic-control specifications....
-
-- Export controls are broader than you think, but they buy more security with coordination
-  Autores: Jingting Fan, Kyle Handley, Nuno Limão
-  Link: https://cepr.org/voxeu/columns/export-controls-are-broader-you-think-they-buy-more-security-coordination
-  Data: 2026-11-21
-  Resumo: China, the EU, and the US are all expanding their export controls on items with both civilian and military applications. This column combines data on US exports with a quantitative trade model to examine the effects of export controls on dual-use goods. When the US and its allies impose controls together, target...
-
-- Locked out: Drivers and consequences of housing affordability pressures in Europe
-  Autores: Robert Beyer, Nina Biljanovska, Alexandra Fotiou, Morgan Maneely, Frederik Toscani
-  Link: https://cepr.org/voxeu/columns/locked-out-drivers-and-consequences-housing-affordability-pressures-europe
-  Data: 2026-11-21
-  Resumo: Rising housing costs have intensified affordability crises across Europe. This column examines the drivers of this growth, its distributional effects on households, and implications for labour mobility. While the pre-global financial crisis rise in house prices was largely driven by credit supply, housing supply...
+- Fiscal consolidations and productivity: Evidence from euro area regions
+  Autores: Yao Chen, Ricardo Duque Gabriel, Mathias Klein, Ana Sofia Pessoa
+  Link: https://cepr.org/voxeu/columns/fiscal-consolidations-and-productivity-evidence-euro-area-regions
+  Data: 2026-11-28
+  Resumo: With public debt high across Europe, how fiscal consolidations affect productivity is again a live question. This column studies spending-based consolidations in 139 euro area regions between 1999 and 2019, using a new utilisation-adjusted measure of total factor productivity. In regions more exposed to consolidation,...
 
 ## ECB Blog (2)
 
-- AI, jobs and prices: what euro area consumers expect
-  Link: https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html
-  Data: 2026-11-27
+- Europe’s quiet tech champions
+  Link: https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html
+  Data: 2026-12-04
 
-- Looking beyond the baseline: how scenario synthesis helps assess risks
-  Link: https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261124~6486644873.en.html
-  Data: 2026-11-24
+- Itchy feet, tighter budget? How households are adapting their summer holiday plans
+  Link: https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html
+  Data: 2026-12-01
