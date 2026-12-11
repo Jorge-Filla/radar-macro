@@ -429,188 +429,151 @@
   "ceda55fe-22eb-4c23-892f-bf70a8e1a644": "2026-12-04",
   "ffddb52c-4576-489c-bdd4-cf11b728d56a": "2026-12-04",
   "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html": "2026-12-04",
-  "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html": "2026-12-04"
+  "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html": "2026-12-04",
+  "https://libertystreeteconomics.newyorkfed.org/?p=47877": "2026-12-11",
+  "065c9dfd-0098-46f4-b0e6-57d72fdb09b1": "2026-12-11",
+  "90a282d7-3972-4cb5-938e-f5893713eff2": "2026-12-11",
+  "72f0f83c-1732-4164-b3ec-3d8c36470bab": "2026-12-11",
+  "d7076e30-7ecc-43dd-8ef3-ac1951446be4": "2026-12-11",
+  "7564bc14-22a3-4b51-a042-da120dbd9b25": "2026-12-11",
+  "3bad7f46-c1ff-4a29-bc5b-f37a3be42197": "2026-12-11",
+  "5f410358-e67a-4656-bda7-3fc9eb81a5db": "2026-12-11",
+  "399b197e-d6fe-4294-9dc8-6f45ef2a1457": "2026-12-11",
+  "421e5bd4-6135-4311-b39c-e19774fd9a58": "2026-12-11",
+  "50a854b4-8f19-40f3-b111-4fbfc142607c": "2026-12-11",
+  "06d467bd-e318-422b-8bbc-8417791d1208": "2026-12-11",
+  "86eea046-a6e1-445f-a01f-4bac019fbf4d": "2026-12-11"
  },
  "recentes": [
   {
-   "id": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
-   "titulo": "AI firms’ FX borrowing",
-   "autores": "Adam Cap, Sebastian Doerr, Kumar Rishabh",
-   "link": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
-   "data": "2026-12-04",
-   "resumo": "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; smaller firms borrow mainly through US dollar loans.",
-   "fonte": "BIS Bulletin",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
-   "titulo": "Foreign demand for stablecoins and the US dollar",
-   "autores": "Rashad Ahmed, Iñaki Aldasoro",
-   "link": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
-   "data": "2026-12-03",
-   "resumo": "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emerging market and developing economies.",
-   "fonte": "BIS Bulletin",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "b4fd71ad-3e24-4d50-8c6d-3f38ed15915c",
-   "titulo": "Undiversified entrepreneurs and the hidden cost of playing it safe",
-   "autores": "Steffen Andersen, Damiano Argan, Luigi Guiso, Fabiano Schivardi",
-   "link": "https://cepr.org/voxeu/columns/undiversified-entrepreneurs-and-hidden-cost-playing-it-safe",
-   "data": "2026-12-04",
-   "resumo": "Owners of private firms typically keep a large share of their overall wealth in their own business. This column uses Danish registry data and an unusual source of variation in owners' wealth concentration – the divorce of a minority shareholder – to show that when owners become more exposed to their firm's risk, they...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "6bdf3195-c314-436c-8312-12451b36f8f6",
-   "titulo": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
-   "autores": "Andrea Poinelli, Loriana Pelizzon, Davide Tomio, Benoit Nguyen, Tobias Linzert",
-   "link": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
-   "data": "2026-12-04",
-   "resumo": "Hedge funds are dominant in Europe’s government bond and repo markets. Using new regulatory data, this column argues that their arbitrage strategies are a key driver of repo rates. Hedge funds are elastic in the cash bond market but inelastic in repo, pushing repo rates on German government bonds away from the ECB’s...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "379838eb-8ebb-4403-af73-84ac98c28efc",
-   "titulo": "Emerging markets in the AI economy: The gains lie downstream",
-   "autores": "Cevat Giray Aksoy, Aleks Bendaj, Tim Deisemann, Pablo García Guzmán, Helena Schweiger",
-   "link": "https://cepr.org/voxeu/columns/emerging-markets-ai-economy-gains-lie-downstream",
-   "data": "2026-12-03",
-   "resumo": "Advanced AI relies on a capital-intensive supply chain of chips, data centres, electricity and specialised research, all concentrated in a handful of economies. Drawing on new analysis in the EBRD Transition Report 2026–27, this column shows that economies in the EBRD regions play almost no role in these upstream...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "bd351820-3324-448f-9b7e-ec7699843f3e",
-   "titulo": "Microeconomic foundations of macroeconomic stabilisation: Robert Hall, Nobel laureate",
-   "autores": "Valerie Ramey",
-   "link": "https://cepr.org/voxeu/columns/microeconomic-foundations-macroeconomic-stabilisation-robert-hall-nobel-laureate",
-   "data": "2026-12-03",
-   "resumo": "When the predictions of the traditional Keynesian models broke down during the 1960s and 1970s, macroeconomists realised that their assumptions that households and firms followed simple, myopic decision rules were leading to faulty policy recommendations. This column reviews the contributions of Robert Hall, the...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "27b6427c-17fb-499f-8d18-4f22a1dfbe39",
-   "titulo": "Updating our picture of work in the age of AI",
-   "autores": "Jennifer Wang, Andreas Haupt, Isaac Robinson, Phil Lewis, Erik Brynjolfsson, Diyi Yang",
-   "link": "https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai",
-   "data": "2026-12-02",
-   "resumo": "Understanding how AI is changing jobs requires an up-to-date account of what people do at work. This column introduces a way to build occupational task lists through AI-conducted interviews with workers. In a pilot study of six US occupations, the interviews reveal responsibilities missing from existing lists and...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "ebc5218a-c416-4038-80c2-eaa6a9a927f2",
-   "titulo": "National and local wage setting in monopsonistic labour markets",
-   "autores": "Emanuele Ciani, Alberto Dalmazzo, Guido de Blasio",
-   "link": "https://cepr.org/voxeu/columns/national-and-local-wage-setting-monopsonistic-labour-markets",
-   "data": "2026-12-02",
-   "resumo": "National wage contracts are often criticised for worsening unemployment in low-productivity regions. Drawing on evidence from Italy, this column shows that employer monopsony power is stronger precisely where productivity is lower. A spatial equilibrium model with labour mobility frictions and local monopsony,...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "11fd8e16-da2b-407a-8ecf-72de9455a75b",
-   "titulo": "The persistent financial development bridge between advanced and developing economies",
-   "autores": "Erik Feyen, Davide S. Mare, Ata Bertay, Jose Marzluf",
-   "link": "https://cepr.org/voxeu/columns/persistent-financial-development-bridge-between-advanced-and-developing-economies",
-   "data": "2026-12-01",
-   "resumo": "How has financial development evolved in developing economies over the past two decades? Are developing countries converging toward advanced economies? This column argues that a financial divide persists between advanced and developing economies, especially in financial markets. Drawing on new data and indices from...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "50899c45-50d5-479e-9300-da2916c5e167",
-   "titulo": "Scientific evidence can inform policy debate across political divides",
-   "autores": "Marco Bertoni, Paolo Falco, Luigi Guiso, Tullio Jappelli, Roberto Nisticò",
-   "link": "https://cepr.org/voxeu/columns/scientific-evidence-can-inform-policy-debate-across-political-divides",
-   "data": "2026-12-01",
-   "resumo": "Debates over immigration, welfare, and pension reform face a shared challenge: citizens often disagree about what policies actually achieve. This column examines whether people in Italy learn from scientific evidence when the media reporting it have an identifiable political orientation. Research-based information...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "b7076049-904f-469c-8900-60bbe0d108f8",
-   "titulo": "Obsolete: The IMF and World Bank’s 2026 Low-Income Country Debt Sustainability Framework",
-   "autores": "Indermit Gill, Brian Pinto",
-   "link": "https://cepr.org/voxeu/columns/obsolete-imf-and-world-banks-2026-low-income-country-debt-sustainability-framework",
-   "data": "2026-11-30",
-   "resumo": "The World Bank and IMF recently concluded the 2026 review of the Low-Income Country Debt Sustainability Framework, used to assess debt sustainability in low- and middle-income developing countries. This column argues that the framework should have been overhauled during the previous review in 2017 to recognise that...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "3d66fbcc-8140-4ecb-ae54-b56084db9b64",
-   "titulo": "The birth and death of currencies since 1850",
-   "autores": "Inaki Aldasoro, Jon Frost, Rudraksh Kansal, Catherine Schenk",
-   "link": "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850",
-   "data": "2026-11-30",
-   "resumo": "Decisions to join a currency union, launch a new national currency, and adopt or reject a foreign currency are commonplace around the world. This column introduces a new database of state-issued currencies over 1850–2026. Of the 568 recorded currencies, 163 are still in circulation; the median lifespan of a currency...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "b724dde1-839f-465f-970e-5caa5921d3b8",
-   "titulo": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies",
-   "autores": "Benjamin Carton, Lukasz Krebel, Danae Kyriakopoulou, Edwin Millar, Lukas Stiefel, Nicolas Stoffels, James Talbot, Simon Voigts, Sebastian Wende",
-   "link": "https://cepr.org/voxeu/columns/not-just-another-supply-shock-monetary-policy-trade-offs-climate-mitigation-policies",
-   "data": "2026-11-29",
-   "resumo": "Climate mitigation policies introduced by governments reduce the long-term physical impacts of climate change, but they can also generate short- and medium-term economic effects that imply trade-offs for central banks. This column examines these trade-offs. It outlines the channels through which climate mitigation...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "47c146e9-d724-4586-bccb-4d434a98519d",
-   "titulo": "How labour demand is changing as AI improves",
-   "autores": "Sakai Ando, Divya Kirti, Willa Lin, Assyifa Szami Ilman",
-   "link": "https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves",
-   "data": "2026-11-29",
-   "resumo": "The rapid advances in AI have raised concerns about labour market disruption. Drawing on over 700 million online job postings across 110 economies, this column finds that labour demand has declined by nearly 10% in more AI-exposed occupations, but this impact has stabilised even as AI has become more capable....",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "ceda55fe-22eb-4c23-892f-bf70a8e1a644",
-   "titulo": "Helping European firms achieve continental scale: Quantifying the economic gains from a 28th regime",
-   "autores": "Allan Gloe Dizioli, Alexandra Fotiou, Jose M. Garrido",
-   "link": "https://cepr.org/voxeu/columns/helping-european-firms-achieve-continental-scale-quantifying-economic-gains-28th",
-   "data": "2026-11-28",
-   "resumo": "Europe’s fragmented business landscape can make it difficult for firms to expand across borders and reach scale. This column examines the economic case for a 28th European enterprise regime: an optional EU-wide legal framework covering firm formation, financing, and insolvency. Model-based simulations suggest that a...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "ffddb52c-4576-489c-bdd4-cf11b728d56a",
-   "titulo": "Fiscal consolidations and productivity: Evidence from euro area regions",
-   "autores": "Yao Chen, Ricardo Duque Gabriel, Mathias Klein, Ana Sofia Pessoa",
-   "link": "https://cepr.org/voxeu/columns/fiscal-consolidations-and-productivity-evidence-euro-area-regions",
-   "data": "2026-11-28",
-   "resumo": "With public debt high across Europe, how fiscal consolidations affect productivity is again a live question. This column studies spending-based consolidations in 139 euro area regions between 1999 and 2019, using a new utilisation-adjusted measure of total factor productivity. In regions more exposed to consolidation,...",
-   "fonte": "VoxEU (CEPR)",
-   "visto_em": "2026-12-04"
-  },
-  {
-   "id": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
-   "titulo": "Europe’s quiet tech champions",
+   "id": "https://libertystreeteconomics.newyorkfed.org/?p=47877",
+   "titulo": "The New York Fed DSGE Model Forecast— December 2026",
    "autores": "",
-   "link": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
-   "data": "2026-12-04",
-   "resumo": "",
-   "fonte": "ECB Blog",
-   "visto_em": "2026-12-04"
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/",
+   "data": "2026-12-11",
+   "resumo": "This post presents an update of the economic forecasts generated by the Federal Reserve Bank of New York’s dynamic stochastic general equilibrium (DSGE) model, which has undergone a few changes. Compared to the September 2026 forecast , the model now projects considerably higher growth and a slower decline in...",
+   "fonte": "NY Fed Liberty Street Economics",
+   "visto_em": "2026-12-11"
   },
   {
-   "id": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
-   "titulo": "Itchy feet, tighter budget? How households are adapting their summer holiday plans",
-   "autores": "",
-   "link": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
-   "data": "2026-12-01",
-   "resumo": "",
-   "fonte": "ECB Blog",
-   "visto_em": "2026-12-04"
+   "id": "065c9dfd-0098-46f4-b0e6-57d72fdb09b1",
+   "titulo": "The AI capability gap: Why national readiness is not enough",
+   "autores": "Nordine Abidi, Mehdi El-Herradi, Sahra Sakha",
+   "link": "https://cepr.org/voxeu/columns/ai-capability-gap-why-national-readiness-not-enough",
+   "data": "2026-12-11",
+   "resumo": "Governments are racing to publish AI strategies, but whether AI lifts productivity will depend on how far it spreads through ordinary firms. This column uses World Bank Enterprise Surveys covering over 100,000 firms in 158 economies to show that explicit AI-related innovation is still rare – about 0.6% of firms...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "90a282d7-3972-4cb5-938e-f5893713eff2",
+   "titulo": "The illiberal penalty: What political pressure does to science",
+   "autores": "Luc Paluskiewicz, Raphaël Wargon",
+   "link": "https://cepr.org/voxeu/columns/illiberal-penalty-what-political-pressure-does-science",
+   "data": "2026-12-11",
+   "resumo": "Academic freedom is under threat even in long-established democracies. Using evidence from Hungary after Viktor Orbán’s election in 2010, this column shows how political pressure reduces the productivity of targeted researchers, disrupts scientific networks, and induces self-censorship and emigration. Hungarian...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "72f0f83c-1732-4164-b3ec-3d8c36470bab",
+   "titulo": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
+   "autores": "Szilard Erhart, András Bethlendi, Kornél Erhart",
+   "link": "https://cepr.org/voxeu/columns/pricing-climate-risks-european-sovereign-credit-ratings-and-borrowing-costs",
+   "data": "2026-12-10",
+   "resumo": "Across Europe, sovereign borrowing costs have risen substantially following post-pandemic inflation spikes and monetary policy tightening. As fiscal authorities contend with elevated debt service burdens, attention has turned to structural determinants of long-term yields. While debt ratios and growth expectations...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "d7076e30-7ecc-43dd-8ef3-ac1951446be4",
+   "titulo": "The US economy’s changing vulnerability to oil shocks",
+   "autores": "Danilo Leiva-León, Giovanni Olivei, Ara Patvakanian, Jenny Tang, Egon Zakrajšek",
+   "link": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
+   "data": "2026-12-10",
+   "resumo": "Historically, oil price shocks have raised costs and depressed real activity in the US economy. However, domestic oil production in the US has since increased and the oil intensity of economic activity has declined. This column shows that the associations between oil price increases and both inflation and employment...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "7564bc14-22a3-4b51-a042-da120dbd9b25",
+   "titulo": "AI advice and the transmission from expectations to economic decisions",
+   "autores": "Yuriy Gorodnichenko, Philipp Heil",
+   "link": "https://cepr.org/voxeu/columns/ai-advice-and-transmission-expectations-economic-decisions",
+   "data": "2026-12-09",
+   "resumo": "Households increasingly turn to AI assistants like ChatGPT or Claude for advice. This column describes the results of a randomised survey experiment with around 4,000 US households that varied both inflation expectations and access to a conversation with an AI assistant. Households asked the assistant about their own...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "3bad7f46-c1ff-4a29-bc5b-f37a3be42197",
+   "titulo": "Stablecoins and the GENIUS Act: Lessons from monetary history",
+   "autores": "Michael Bordo, Carolyn Wilkins",
+   "link": "https://cepr.org/voxeu/columns/stablecoins-and-genius-act-lessons-monetary-history",
+   "data": "2026-12-09",
+   "resumo": "Stablecoins could improve cross-border payments, support tokenised financial markets and reinforce the international role of the dollar. Drawing on the history of private money in five countries, this column examines what the GENIUS Act gets right, where vulnerabilities remain, and why dollar dominance depends on much...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "5f410358-e67a-4656-bda7-3fc9eb81a5db",
+   "titulo": "The asymmetric and prolonged cost of uncertainty on investment and employment: Evidence from Greece",
+   "autores": "Georgios Gatopoulos, Alexandros Louka, Arsenios-Georgios Prelorentzos, Evangelia Valavanioti, Nikolaos Vettas",
+   "link": "https://cepr.org/voxeu/columns/asymmetric-and-prolonged-cost-uncertainty-investment-and-employment-evidence-greece",
+   "data": "2026-12-08",
+   "resumo": "Economic uncertainty can discourage firms’ investment and employment decisions. Using microdata from Business and Consumer Surveys (BCS), this column constructs new, complementary business uncertainty indices for Greece based on ex-ante forecast disagreement and ex-post forecast errors, together with a firm-level...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "399b197e-d6fe-4294-9dc8-6f45ef2a1457",
+   "titulo": "Attracting skilled migrants: The roles of income redistribution, quality of institutions, and public services",
+   "autores": "Leoluca Villa, Giacomo Corneo, Guido Neidhofer",
+   "link": "https://cepr.org/voxeu/columns/attracting-skilled-migrants-roles-income-redistribution-quality-institutions-and",
+   "data": "2026-12-08",
+   "resumo": "Redistribution policy affects the skill composition of migrants. Using administrative data on the universe of Italians registered abroad, this column confirms that more redistributive destinations attract less skilled migrants. However, egalitarian access to high-quality education and healthcare, together with strong...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "421e5bd4-6135-4311-b39c-e19774fd9a58",
+   "titulo": "When rates rise, debt structure matters: The floating rate channel in the euro area",
+   "autores": "Eeva Kerola, Olli-Matti Laine, Aleksi Paavola",
+   "link": "https://cepr.org/voxeu/columns/when-rates-rise-debt-structure-matters-floating-rate-channel-euro-area",
+   "data": "2026-12-07",
+   "resumo": "The ECB’s rapid monetary tightening after 2022 raised borrowing costs across the euro area, but not equally to all firms. This column uses loan-level data to examine how firms’ exposure to floating-rate debt shaped their response to the tightening. The authors find that firms with high exposure to floating-rate loans...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "50a854b4-8f19-40f3-b111-4fbfc142607c",
+   "titulo": "Sudden stops, steady remittances: Migrant transfers as crisis insurance",
+   "autores": "Jafet Baca, Justin S. Eloriaga",
+   "link": "https://cepr.org/voxeu/columns/sudden-stops-steady-remittances-migrant-transfers-crisis-insurance",
+   "data": "2026-12-06",
+   "resumo": "Remittances to low- and middle-income countries now dwarf official aid, yet the channels through which they flow are becoming more costly and more contested. This column uses data on 160 remittance-receiving economies between 1980 and 2022 to ask whether these transfers act as insurance when foreign capital suddenly...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "06d467bd-e318-422b-8bbc-8417791d1208",
+   "titulo": "Understanding the implications of climate risk: A research agenda for climate finance and macroeconomics",
+   "autores": "Michael Barnett, Anastasia Pappas, Parinitha Sastry, Caterina Seghini, Kevin Stiroh",
+   "link": "https://cepr.org/voxeu/columns/understanding-implications-climate-risk-research-agenda-climate-finance-and",
+   "data": "2026-12-05",
+   "resumo": "Climate risk is priced by insurers and banks, shapes macroeconomic and fiscal outcomes, and challenges the models that guide policy. Drawing on a workshop with early-career researchers, senior economists, and policymakers, this column sets out a research agenda around one set of questions: How is climate risk shared...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "86eea046-a6e1-445f-a01f-4bac019fbf4d",
+   "titulo": "On-the-job search in Europe and the US",
+   "autores": "Alexander Bick, Antonio Dias da Silva, Marco Weissler",
+   "link": "https://cepr.org/voxeu/columns/job-search-europe-and-us",
+   "data": "2026-12-05",
+   "resumo": "Why do people look for new jobs while already employed? This column examines the job search of prime-age employees in Europe and the US and their motives. US workers primarily search for better pay and career advancement, possibly because there is more room to climb the job ladder. In contrast, European workers search...",
+   "fonte": "VoxEU (CEPR)",
+   "visto_em": "2026-12-11"
   }
  ]
 }
